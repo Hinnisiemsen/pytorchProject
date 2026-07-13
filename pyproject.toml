@@ -1,0 +1,8 @@
+[project]
+name = "strava-title-generator"
+version = "0.1.0"
+description = "Strava ride title generator trained on Malte Dietz activities"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["backend", "ml"]
